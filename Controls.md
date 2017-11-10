@@ -1,4 +1,0 @@
-Windows   
-Interface   
-Objects   
-World   
