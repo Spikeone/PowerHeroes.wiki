@@ -7,3 +7,4 @@ Welcome to the PowerHeroes wiki!
    
 # Controls   
 [addSwitchButtonToWindow](https://github.com/Spikeone/PowerHeroes/wiki/addSwitchButtonToWindow)   
+[addButtonToWindow](https://github.com/Spikeone/PowerHeroes/wiki/addButtonToWindow)   
