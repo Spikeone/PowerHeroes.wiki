@@ -1,5 +1,7 @@
 Welcome to the PowerHeroes wiki!   
-# Windows
+# Screenshots   
+   
+# Windows   
 [buildWindow](https://github.com/Spikeone/PowerHeroes/wiki/Windows)   
    
 # Controls   
