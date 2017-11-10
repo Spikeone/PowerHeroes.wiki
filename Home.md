@@ -1,5 +1,6 @@
 Welcome to the PowerHeroes wiki!   
 # Screenshots   
+[all Screenshots](https://github.com/Spikeone/PowerHeroes/wiki/Screenshots)   
    
 # Windows   
 [buildWindow](https://github.com/Spikeone/PowerHeroes/wiki/Windows)   
