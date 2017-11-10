@@ -37,8 +37,8 @@ Should the text have an outline or not. The parameter is passed to the addText f
    
 ## Example Call   
 ```powershell
-addButtonToWindow $strType "BTN_EDITOR_QUIT" "Red" 136 20 12 166 "Quit" 48 4 "Gold" $False
+addButtonToWindow "WND_QUIT_EDITOR" "BTN_EDITOR_QUIT_YES" "Red" 60 20 12 56 "Yes" 8 4 "Gold" $False
 ```   
    
 ## Result   
-![](https://picload.org/image/rcicoiil/switchbutton.png)
+![](https://image.ibb.co/dnR4DG/Quitbutton.png)
