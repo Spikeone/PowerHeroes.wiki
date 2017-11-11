@@ -1,6 +1,6 @@
 Welcome to the PowerHeroes wiki!   
 # Downloadable versions   
-[Version 0.1 - The Editor Update](http://www.rfmonline.de/rttr/spike/powerheroes-0.1.zip)  
+[Version 0.1.0 - The Editor Update](http://www.rfmonline.de/rttr/spike/powerheroes-0.1.zip)  
 [Version 0.1.1 - The Player Update](http://www.rfmonline.de/rttr/spike/powerheroes-0.1.1.zip)  
    
 # Screenshots   
