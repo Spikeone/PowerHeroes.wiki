@@ -4,7 +4,8 @@ Welcome to the PowerHeroes wiki!
 [Version 0.1.1 - The Player Update](http://www.rfmonline.de/rttr/spike/powerheroes-0.1.1.zip)  
 [Version 0.2.0 - The Singleplayer Update](http://www.rfmonline.de/rttr/spike/powerheroes-0.2.0.rar)  
 [Version 0.2.1 - The Infos Update](https://drive.google.com/open?id=1TwvOziHKFXZ6tabbyC787TvieKZlJ3_k)  
-[Version 0.2.2 - The Building Quality Update](https://drive.google.com/open?id=12fPYgLDidvQ3wTojAv3d3pUxzPD3FKuk)   
+[Version 0.2.2 - The Building Quality Update](https://drive.google.com/open?id=12fPYgLDidvQ3wTojAv3d3pUxzPD3FKuk)
+[Version 0.2.3 - The Singleplayermenu and Cursor Update](https://drive.google.com/open?id=176XIfpZYrCXQx9KhiRwh8becWL4pRT2y)   
    
 # Screenshots   
 [all Screenshots](https://github.com/Spikeone/PowerHeroes/wiki/Screenshots)   
