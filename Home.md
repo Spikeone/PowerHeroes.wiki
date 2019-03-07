@@ -6,6 +6,7 @@ Welcome to the PowerHeroes wiki!
 [Version 0.2.1 - The Infos Update](https://drive.google.com/open?id=1TwvOziHKFXZ6tabbyC787TvieKZlJ3_k)  
 [Version 0.2.2 - The Building Quality Update](https://drive.google.com/open?id=12fPYgLDidvQ3wTojAv3d3pUxzPD3FKuk)   
 [Version 0.2.3 - The Singleplayermenu and Cursor Update](https://drive.google.com/open?id=176XIfpZYrCXQx9KhiRwh8becWL4pRT2y)   
+[Version 0.3.0 - The Building Update](https://drive.google.com/open?id=1VzHFUHdCj9lcWu64-Fs6GduMRnkSW6XO)   
    
 # Screenshots   
 [all Screenshots](https://github.com/Spikeone/PowerHeroes/wiki/Screenshots)   
