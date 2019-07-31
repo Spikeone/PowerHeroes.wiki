@@ -4,7 +4,7 @@
 ### Fixes:
 * Fixed a bug that prevented map saving / loading when generating MMAP
 ### Changes:
-* none
+* Most graphics are internally now referenced with *.bitmap rather than just any index in an array, allowing me to either reference the image or graphics for better manipulation
 ### Addition:
 * There now is an army array and base functions for drawing and adding armies are implemented
 * Base buttons for army management are now correctly added, still need functionality
