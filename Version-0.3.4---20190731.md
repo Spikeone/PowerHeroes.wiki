@@ -9,3 +9,4 @@
 * There now is an army array and base functions for drawing and adding armies are implemented
 * Base buttons for army management are now correctly added, still need functionality
 * It's now possible to change the tiles-per-scroll amount (1 to 5)
+* It's now possible to freely scale the window (0 < scale < n), - and + still try to set the size to the next integer size ( 1 <= scale <= 3). If you hit + with a current scale of 1.99, the window size will be set to 2 (perfect pixels), if you hit - at the same scale, the size will be set to 1 (perfect pixels)
