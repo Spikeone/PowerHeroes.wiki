@@ -1,4 +1,5 @@
-![Editor](https://preview.ibb.co/hpjGtG/Unbenannt.png)
+## Screenshots by major version
+[Alpha](https://github.com/Spikeone/PowerHeroes/wiki/Screenshots---Alpha)   
 
 ![](https://i.imgur.com/ztwAJ7G.png)
 
