@@ -11,6 +11,7 @@ Welcome to the PowerHeroes wiki!
 [Version 0.3.2 - The Who Is Next Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.3.2---20190528)   
 [Version 0.3.3 - The Continent And Movement Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.3.3---20190608)  
 [Version 0.3.4 - The Army Preparation Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.3.4---20190731)     
+[Version 0.3.5 - The Raise Banners Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.3.5-20190807)    
    
 # Screenshots   
 [all Screenshots](https://github.com/Spikeone/PowerHeroes/wiki/Screenshots)   
