@@ -1,2 +1,9 @@
+## Version 0.3.4 
+![](https://i.imgur.com/GDekQr6.png)
+   
+![](https://i.imgur.com/hxfdIeF.png)
+   
+![](https://i.imgur.com/XZaN7R6.png)
+   
 ## Version 0.3.6 
 ![](https://i.imgur.com/R3IzJIa.png)
