@@ -5,7 +5,7 @@
 * none
 ### Changes:
 * Army now needs further preconditions
-* Graphics have been changed to a more bolt design
+* Graphics have been changed to a more simple and straightforward design
 * Removed all SetPixel Loops
 ### Addition:
 * none
