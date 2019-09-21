@@ -1,5 +1,5 @@
 ## Download
-[PowerHeroes - 0.3.6](https://drive.google.com/open?id=1qGctCBWZTj6tpZJo229fteEKCWcK7Sbq)
+[PowerHeroes - 0.3.6](https://drive.google.com/open?id=11X8anvYJp_bqQY_g-CKno52o0mmPv-jY)
 ## Changelog
 ### Fixes:
 * none
