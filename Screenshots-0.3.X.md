@@ -7,3 +7,9 @@
    
 ## Version 0.3.6 
 ![](https://i.imgur.com/R3IzJIa.png)
+   
+## Version 0.3.7 
+![](https://i.imgur.com/2JLt6SN.png)
+   
+![](https://i.imgur.com/xzUdfrT.png)
+   
