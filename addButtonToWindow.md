@@ -40,7 +40,7 @@ Should the text have an outline or not. The parameter is passed to the addText f
    
 ## Example Call   
 ```powershell
-addButtonToWindow "WND_QUIT_EDITOR" "BTN_EDITOR_QUIT_YES" "Red" 60 20 12 56 "Yes" 8 4 "Gold" $False
+addButtonToWindow "WND_QUIT_EDITOR" "BTN_EDITOR_QUIT_YES" "Red" 60 20 12 56 $False "Yes" 8 4 "Gold" $False
 ```   
    
 ## Result   
