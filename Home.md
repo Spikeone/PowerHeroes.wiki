@@ -19,7 +19,7 @@ Welcome to the PowerHeroes wiki!
 [all Screenshots](https://github.com/Spikeone/PowerHeroes/wiki/Screenshots)   
    
 # Windows   
-[buildWindow](https://github.com/Spikeone/PowerHeroes/wiki/Windows)   
+[buildWindow](https://github.com/Spikeone/PowerHeroes/wiki/buildWindow)   
    
 # Controls   
 [addSwitchButtonToWindow](https://github.com/Spikeone/PowerHeroes/wiki/addSwitchButtonToWindow)   
