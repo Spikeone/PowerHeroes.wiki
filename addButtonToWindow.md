@@ -1,4 +1,4 @@
-# addButtonToWindow($strWindow, $strName, $strBtnColor, $iSizeX, $iSizeY, $iPosX, $iPosY, $strText, $iTextX, $iTextY, $strColor, $doOutline)
+# addButtonToWindow($strWindow, $strName, $strBtnColor, $iSizeX, $iSizeY, $iPosX, $iPosY, $isPressed, $strText, $iTextX, $iTextY, $strColor, $doOutline)
 ## $strWindow  
 Name of the window the switchbutton is added to.  
   
@@ -19,6 +19,9 @@ This is the X-Position of the button.
    
 ## $iPosY   
 This is the Y-Position of the button.  
+   
+## $isPressed 
+This controls if the new button is drawn as pressed.  
    
 ## $strText   
 This is the text that is written on the button. The parameter is passed to the addText function.   
