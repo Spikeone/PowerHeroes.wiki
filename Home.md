@@ -12,7 +12,8 @@ Welcome to the PowerHeroes wiki!
 [Version 0.3.3 - The Continent And Movement Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.3.3---20190608)  
 [Version 0.3.4 - The Army Preparation Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.3.4---20190731)     
 [Version 0.3.5 - The Raise Banners Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.3.5-20190807)    
-[Version 0.3.6 - The UI Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.3.6-20190913)    
+[Version 0.3.6 - The UI Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.3.6-20190913)  
+[Version 0.3.7 - The Recruits Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.3.7-20190929)  
    
 # Screenshots   
 [all Screenshots](https://github.com/Spikeone/PowerHeroes/wiki/Screenshots)   
