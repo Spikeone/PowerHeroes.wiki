@@ -13,3 +13,6 @@
    
 ![](https://i.imgur.com/xzUdfrT.png)
    
+## Version 0.3.7 
+![](https://i.imgur.com/ObHrV7l.png)
+   
