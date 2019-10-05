@@ -14,6 +14,7 @@ Welcome to the PowerHeroes wiki!
 [Version 0.3.5 - The Raise Banners Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.3.5-20190807)    
 [Version 0.3.6 - The UI Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.3.6-20190913)  
 [Version 0.3.7 - The Recruits Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.3.7-20190929)  
+[Version 0.3.8 - The Recruits Update Update]https://github.com/Spikeone/PowerHeroes/wiki/Version-0.3.8---20191005)  
    
 # Screenshots   
 [all Screenshots](https://github.com/Spikeone/PowerHeroes/wiki/Screenshots)   
