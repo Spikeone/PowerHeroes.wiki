@@ -16,3 +16,6 @@
 ## Version 0.3.7 
 ![](https://i.imgur.com/ObHrV7l.png)
    
+## Version 0.3.10 
+![](https://i.imgur.com/SB6a0jx.png)
+   
