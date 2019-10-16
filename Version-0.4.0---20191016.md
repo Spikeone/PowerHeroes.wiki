@@ -7,5 +7,6 @@
 ### Changes:
 * Escape menu in singleplayer now has proper buttons and works as intended
 * There is no missing space when scrolling to the very right and opening escape menu or combat results
+* Tileinfo for buildings now shows the correct player color
 ### Addition:
 * none
