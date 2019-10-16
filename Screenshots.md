@@ -1,4 +1,6 @@
 ## Screenshots by major version
-[Alpha](https://github.com/Spikeone/PowerHeroes/wiki/Screenshots---Alpha)   
-[0.2.X](https://github.com/Spikeone/PowerHeroes/wiki/Screenshots---0.2.X)   
-[0.3.X](https://github.com/Spikeone/PowerHeroes/wiki/Screenshots-0.3.X)   
+[Version 0.4.X](https://github.com/Spikeone/PowerHeroes/wiki/Screenshots---0.4.X)  
+[Version 0.3.X](https://github.com/Spikeone/PowerHeroes/wiki/Screenshots-0.3.X)   
+[Version 0.2.X](https://github.com/Spikeone/PowerHeroes/wiki/Screenshots---0.2.X)  
+[Alpha Version](https://github.com/Spikeone/PowerHeroes/wiki/Screenshots---Alpha)   
+  
