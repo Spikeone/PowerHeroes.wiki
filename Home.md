@@ -1,23 +1,47 @@
 Welcome to the PowerHeroes wiki!   
 # Downloadable versions   
-[Version 0.1.0 - The Editor Update](http://www.rfmonline.de/rttr/spike/powerheroes-0.1.zip)  
-[Version 0.1.1 - The Player Update](http://www.rfmonline.de/rttr/spike/powerheroes-0.1.1.zip)  
-[Version 0.2.0 - The Singleplayer Update](http://www.rfmonline.de/rttr/spike/powerheroes-0.2.0.rar)  
-[Version 0.2.1 - The Infos Update](https://drive.google.com/open?id=1TwvOziHKFXZ6tabbyC787TvieKZlJ3_k)  
-[Version 0.2.2 - The Building Quality Update](https://drive.google.com/open?id=12fPYgLDidvQ3wTojAv3d3pUxzPD3FKuk)   
-[Version 0.2.3 - The Singleplayermenu and Cursor Update](https://drive.google.com/open?id=176XIfpZYrCXQx9KhiRwh8becWL4pRT2y)   
-[Version 0.3.0 - The Building Update](https://drive.google.com/open?id=1VzHFUHdCj9lcWu64-Fs6GduMRnkSW6XO)   
-[Version 0.3.1 - The Scaling Update](https://drive.google.com/open?id=10VNau6QGI9a9X6Uek6T4rRY47voJRs7f)   
-[Version 0.3.2 - The Who Is Next Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.3.2---20190528)   
-[Version 0.3.3 - The Continent And Movement Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.3.3---20190608)  
-[Version 0.3.4 - The Army Preparation Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.3.4---20190731)     
-[Version 0.3.5 - The Raise Banners Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.3.5-20190807)    
-[Version 0.3.6 - The UI Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.3.6-20190913)  
-[Version 0.3.7 - The Recruits Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.3.7-20190929)  
-[Version 0.3.8 - The Recruits Update Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.3.8---20191005)  
-[Version 0.3.9 - The Movement Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.3.9---20191005)  
+### Current Version:   
+
+
+<details>
+  <summary>Old Versions 0.4.X</summary>
+  
+</details>
+
+<details>
+  <summary>Old Versions 0.3.X</summary>
+
 [Version 0.3.10 - The Combat Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.3.10-20191011)  
+[Version 0.3.9 - The Movement Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.3.9---20191005)  
+[Version 0.3.8 - The Recruits Update Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.3.8---20191005)  
+[Version 0.3.7 - The Recruits Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.3.7-20190929)  
+[Version 0.3.6 - The UI Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.3.6-20190913)  
+[Version 0.3.5 - The Raise Banners Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.3.5-20190807)    
+[Version 0.3.4 - The Army Preparation Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.3.4---20190731)     
+[Version 0.3.3 - The Continent And Movement Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.3.3---20190608)    
+[Version 0.3.2 - The Who Is Next Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.3.2---20190528)   
+[Version 0.3.1 - The Scaling Update](https://drive.google.com/open?id=10VNau6QGI9a9X6Uek6T4rRY47voJRs7f)   
+[Version 0.3.0 - The Building Update](https://drive.google.com/open?id=1VzHFUHdCj9lcWu64-Fs6GduMRnkSW6XO)   
+</details>
+
+<details>
+  <summary>Old Versions 0.2.X</summary>
+  
+[Version 0.2.3 - The Singleplayermenu and Cursor Update](https://drive.google.com/open?id=176XIfpZYrCXQx9KhiRwh8becWL4pRT2y)   
+[Version 0.2.2 - The Building Quality Update](https://drive.google.com/open?id=12fPYgLDidvQ3wTojAv3d3pUxzPD3FKuk)   
+[Version 0.2.1 - The Infos Update](https://drive.google.com/open?id=1TwvOziHKFXZ6tabbyC787TvieKZlJ3_k)  
+[Version 0.2.0 - The Singleplayer Update](http://www.rfmonline.de/rttr/spike/powerheroes-0.2.0.rar)  
+
+</details>
    
+<details>
+  <summary>Old Versions 0.1.X</summary>
+  
+[Version 0.1.1 - The Player Update](http://www.rfmonline.de/rttr/spike/powerheroes-0.1.1.zip)  
+[Version 0.1.0 - The Editor Update](http://www.rfmonline.de/rttr/spike/powerheroes-0.1.zip)  
+
+</details>
+
 # Screenshots   
 [all Screenshots](https://github.com/Spikeone/PowerHeroes/wiki/Screenshots)   
    
