@@ -1,8 +1,8 @@
 Welcome to the PowerHeroes wiki!   
 # Downloadable versions   
 ### Current Version:   
-
-
+[Version 0.4.0 - The Better Escape Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.4.0---20191016)   
+    
 <details>
   <summary>Old Versions 0.4.X</summary>
   
