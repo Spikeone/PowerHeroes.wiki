@@ -2,11 +2,12 @@ Welcome to the PowerHeroes wiki!
 # Downloadable versions   
 ### Current Version:   
 
-[Version 0.4.2 - The People,Prices and Center Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.4.2-20191019)   
+[Version 0.4.3 - The List Armies Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.4.3-20191103)   
     
 <details>
   <summary>Old Versions 0.4.X</summary>
   
+[Version 0.4.2 - The People,Prices and Center Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.4.2-20191019)   
 [Version 0.4.1 - The Better Input Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.4.1-20191017)   
 [Version 0.4.0 - The Better Escape Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.4.0---20191016)   
 </details>
