@@ -2,11 +2,12 @@ Welcome to the PowerHeroes wiki!
 # Downloadable versions   
 ### Current Version:   
 
-[Version 0.4.4 - The Unused Army Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.4.4-20191104)   
+[Version 0.4.5 - Second Sound Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.4.5-20191104)   
     
 <details>
   <summary>Old Versions 0.4.X</summary>
   
+[Version 0.4.4 - The Unused Army Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.4.4-20191104)   
 [Version 0.4.3 - The List Armies Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.4.3-20191103)  
 [Version 0.4.2 - The People,Prices and Center Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.4.2-20191019)   
 [Version 0.4.1 - The Better Input Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.4.1-20191017)   
