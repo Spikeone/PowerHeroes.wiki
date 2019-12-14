@@ -5,7 +5,7 @@ Welcome to the PowerHeroes wiki!
 [Version 0.5.0 - First Multiplayer Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.5.0---20191214)   
     
 <details>
-  <summary>Old Versions 0.4.X</summary>
+  <summary>Old Versions 0.5.X</summary>
   
 
 </details>
