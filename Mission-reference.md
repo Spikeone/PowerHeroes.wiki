@@ -89,4 +89,56 @@ This function shows a text window to the player. It has 12 lines with up to 67 c
 | Parameter     | Description   | Example  |
 | :------------- |:------------- | :-----|
 | ActionGroup | This is your ID for referencing this event | 1 |
-| Text | This is the text that is shown | I'm showing a nice text here, \n \n \n \n but I like 4 new lines as well! |
+| Text | This is the text that is shown | I'm showing a nice text here, \n \n \n \n but I like 4 new lines as well! |  
+   
+## Numeric values
+The game uses numeric values for building IDs and for ware IDs which you can find in the following tables.   
+
+**Ware IDs**   
+
+| Value     | Description   |
+| :------------- |:-------------|
+| <1 | Invalid! |
+| 1 | Gold |
+| 2 | Wood |
+| 3 | Food |
+| >3 | Invalid! |   
+   
+**Building IDs**   
+
+| Value     | Description   |
+| :------------- |:------------- |
+| <0 | Invalid! |
+| 0 | HQ |
+| 1 | HOUSE_SMALL |
+| 2 | HOUSE_MEDIUM |
+| 3 | HOUSE_LARGE |
+| 4 | FARM |
+| 5 | FIELD |
+| 6 | WELL |
+| 7 | MINE |
+| 8 | SAWMILL |
+| 9 | BARRACKS |
+| 10 | ARCHERRANGE |
+| 11 | Stable |
+| 12 | TOWER |
+| >12 | Invalid! |   
+   
+**Player IDs**   
+
+| Value     | Description   |
+| :------------- |:------------- |
+| <1 | Invalid! |
+| 1 | Human player |
+| 2 | AI#1 |
+| 3 | AI#2 |
+| 4 | AI#3 |
+| >4 | Invalid! |   
+    
+**State**   
+
+| Value     | Description   |
+| :------------- |:------------- |
+| <=0.0 | Set to 0% |
+| 0.0 < n < 1.0 | Percent of the building state |
+| >=1.0 | Set to done |
