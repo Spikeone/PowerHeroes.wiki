@@ -1,5 +1,27 @@
-# Folder structure
-TODO
+# Folder structure   
+The folder structure is frankly easy. The following explains each folder and it's use.
+   
+| Level 1 | Level 2 | Level 3 | Desription |   
+| :------------- |:------------- | :-----| :----- |
+| CAMPAIGN | | | This is the base folder containing all campaigns shown in the campaign screen |
+| | Folder | | This is the folder that contains all files for an campaign. Do not use spaces but instead underscores, they are replaced in the game. |
+| | | Description.dat | This file contains the description shown for your campaign. You have 12 lines with 27 characters each. Only the first 12 lines are read |
+| | | Mapfile.smf | This is a mapfile. Missions are ordered by name, thats why you should prefix them with numbers. The first 3 letters of every mapfile are removed when loading them. Do not use spaces, use underscores instead, they are replaced in the game. |
+| | | Mapfile.msf | This is a map script file. They need to have the same name as the corresponding map. |
+   
+For the example:
+| Level 1 | Level 2 | Level 3 | Desription |   
+| :------------- |:------------- | :-----| :----- |
+| CAMPAIGN | | | Basefolder |
+| | AN_EXAMPLE | | Campaignfolder. Resulting in the name "An Example" ingame |
+| | | Description.dat | Contains the description shown when the campaign is selected |
+| | | 01_THE_BEGINNING.smf | This is the first map shown in the selection screen. It's shown as "The Beginning" |
+| | | 01_THE_BEGINNING.msf | This is the scriptfile loaded for the map 01_THE_BEGINNING.smf |
+| | | 02_TO_BATTLE.smf | This is the second map shown in the selection screen. It's shown as "To Battle" |
+| | | 02_TO_BATTLE.msf | This is the scriptfile loaded for the map 02_TO_BATTLE.smf |
+| | | 03_SWEET_HOME.smf | This is the third map shown in the selection screen. It's shown as "Sweet Home" |
+| | | 03_SWEET_HOME.msf | This is the scriptfile loaded for the map 03_SWEET_HOME.smf |
+
 # Scripting
 ## Events
 TODO
