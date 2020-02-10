@@ -29,8 +29,12 @@ For the example:
 | | | 03_SWEET_HOME.smf | This is the third map shown in the selection screen. It's shown as "Sweet Home" |
 | | | 03_SWEET_HOME.msf | This is the scriptfile loaded for the map 03_SWEET_HOME.smf |
 
+[Home](https://github.com/Spikeone/PowerHeroes/wiki/Mission-reference#content)   
+
 # Scripting
 ## Events
+
+[Home](https://github.com/Spikeone/PowerHeroes/wiki/Mission-reference#content)   
 TODO
 ## Actions
 Actions are actions that can be taken uppon events. Every action has an action group assigned as first parameter. This one is used as external ID which you can use for reference.   
@@ -118,7 +122,9 @@ This function shows a text window to the player. It has 12 lines with up to 67 c
 | Parameter     | Description   | Example  |
 | :------------- |:------------- | :-----|
 | ActionGroup | This is your ID for referencing this event | 1 |
-| Text | This is the text that is shown | I'm showing a nice text here, \n \n \n \n but I like 4 new lines as well! |  
+| Text | This is the text that is shown | I'm showing a nice text here, \n \n \n \n but I like 4 new lines as well! | 
+
+[Home](https://github.com/Spikeone/PowerHeroes/wiki/Mission-reference#content)    
    
 ## Numeric values
 The game uses numeric values for building IDs and for ware IDs which you can find in the following tables.   
@@ -171,3 +177,5 @@ The game uses numeric values for building IDs and for ware IDs which you can fin
 | <=0.0 | Set to 0% |
 | 0.0 < n < 1.0 | Percent of the building state |
 | >=1.0 | Set to done |
+
+[Home](https://github.com/Spikeone/PowerHeroes/wiki/Mission-reference#content)   
