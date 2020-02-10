@@ -61,5 +61,5 @@ Welcome to the PowerHeroes wiki!
 [all Screenshots](https://github.com/Spikeone/PowerHeroes/wiki/Screenshots)   
 
 # Mission reference   
-With Version 0.5.3 you will be able to create a campaign. For how to organize your folders or write scripts you can [see this reference](https://github.com/Spikeone/PowerHeroes/wiki/Mission-reference) and create your own campaign.   
+With Version 0.5.2 you will be able to create a campaign. For how to organize your folders or write scripts you can [see this reference](https://github.com/Spikeone/PowerHeroes/wiki/Mission-reference) and create your own campaign.   
 [See reference](https://github.com/Spikeone/PowerHeroes/wiki/Mission-reference)
