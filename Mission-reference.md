@@ -1,3 +1,10 @@
+# Content   
+
+[Folder structure](https://github.com/Spikeone/PowerHeroes/wiki/Mission-reference#folder-structure)   
+[Events](https://github.com/Spikeone/PowerHeroes/wiki/Mission-reference#events)   
+[Actions](https://github.com/Spikeone/PowerHeroes/wiki/Mission-reference#actions)   
+[Numeric Constants](https://github.com/Spikeone/PowerHeroes/wiki/Mission-reference#numeric-values)   
+   
 # Folder structure   
 The folder structure is frankly easy. The following explains each folder and it's use.
    
