@@ -1,5 +1,5 @@
 ## Download
-[PowerHeroes - 0.6.0](https://drive.google.com/open?id=1dbl4Vsx-yztrL_bjn1RW_Nzuw6AJSwI9)
+[PowerHeroes - 0.6.0](https://drive.google.com/open?id=1BqPs7bwJ3N4pqJ9zntdL-6mt6m5nYT1b)
 ## Changelog
 ### Fixes:
 * Fixed MMAP generation (save all maps once again!)
