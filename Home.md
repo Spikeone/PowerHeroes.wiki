@@ -2,11 +2,17 @@ Welcome to the PowerHeroes wiki!
 # Downloadable versions   
 ### Current Version:   
 
-[Version 0.5.1 - I Can See You Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.5.1---20191219)   
+[Version 0.6.0 - Campaigns Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.6.0---20200202)    
+
+<details>
+  <summary>Old Versions 0.6.X</summary>
+    
+</details>
     
 <details>
   <summary>Old Versions 0.5.X</summary>
   
+[Version 0.5.1 - I Can See You Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.5.1---20191219)   
 [Version 0.5.0 - First Multiplayer Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.5.0---20191214)   
 </details>
     
