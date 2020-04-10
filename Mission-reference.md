@@ -11,7 +11,7 @@ The folder structure is frankly easy. The following explains each folder and it'
 | Level 1 | Level 2 | Level 3 | Desription |   
 | :------------- |:------------- | :-----| :----- |
 | CAMPAIGN | | | This is the base folder containing all campaigns shown in the campaign screen |
-| | Folder | | This is the folder that contains all files for an campaign. Do not use spaces but instead underscores, they are replaced in the game. |
+| | Folder | | This is the folder that contains all files for an campaign. The folder name is also the campaign display name. Do not use spaces but instead underscores, they are replaced in the game. |
 | | | Description.dat | This file contains the description shown for your campaign. You have 12 lines with 27 characters each. Only the first 12 lines are read |
 | | | Mapfile.smf | This is a mapfile. Missions are ordered by name, thats why you should prefix them with numbers. The first 3 letters of every mapfile are removed when loading them. Do not use spaces, use underscores instead, they are replaced in the game. |
 | | | Mapfile.msf | This is a map script file. They need to have the same name as the corresponding map. |
