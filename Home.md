@@ -2,11 +2,13 @@ Welcome to the PowerHeroes wiki!
 # Downloadable versions   
 ### Current Version:   
 
-[Version 0.6.0 - Campaigns Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.6.0---20200202)    
+
+[Version 0.6.1 - Multiplayer Days End](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.6.1---20200410)    
 
 <details>
   <summary>Old Versions 0.6.X</summary>
     
+[Version 0.6.0 - Campaigns Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.6.0---20200202)   
 </details>
     
 <details>
