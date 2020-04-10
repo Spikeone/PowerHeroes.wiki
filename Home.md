@@ -3,7 +3,7 @@ Welcome to the PowerHeroes wiki!
 ### Current Version:   
 
 
-[Version 0.6.1 - Multiplayer Days End](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.6.1---20200410)    
+[Version 0.6.1 - Multiplayer End Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.6.1---20200410)    
 
 <details>
   <summary>Old Versions 0.6.X</summary>
