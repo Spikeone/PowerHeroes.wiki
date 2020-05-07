@@ -1,4 +1,5 @@
 Welcome to the PowerHeroes wiki!   
+Join our [Discord](https://discord.gg/ATGmvuN)    
 # Downloadable versions   
 ### Current Version:   
 
