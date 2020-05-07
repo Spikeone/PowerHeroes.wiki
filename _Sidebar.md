@@ -1,4 +1,4 @@
-[![Foo](https://i.imgur.com/KPyg7nv.png)](https://discord.gg/kyTQsSx)
+[![Foo](https://i.imgur.com/KPyg7nv.png)](https://discord.gg/ATGmvuN)
 
 [Home](https://github.com/Spikeone/PowerHeroes/wiki)
 # Screenshots   
