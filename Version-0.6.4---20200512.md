@@ -7,5 +7,5 @@
 ### Changes:
 * Changed the application icon
 * attacking now also costs 2 movementpoints
-### Addition:
+### Additions:
 * Army battles are now synchronized
