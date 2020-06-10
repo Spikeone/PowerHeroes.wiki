@@ -3,11 +3,12 @@ Join our [Discord](https://discord.gg/ATGmvuN)
 # Downloadable versions   
 ### Current Version:   
 
-[Version 0.6.6 - Multiplayer Tileinfo Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.6.6---20200517)    
+[Version 0.6.7 - Multiplayer Escape Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.6.7---20200610)    
 
 <details>
   <summary>Old Versions 0.6.X</summary>
     
+[Version 0.6.6 - Multiplayer Tileinfo Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.6.6---20200517)  
 [Version 0.6.5 - Multiplayer Sound Fixes Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.6.5---20200513)  
 [Version 0.6.4 - Multiplayer Armies II Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.6.4---20200512)  
 [Version 0.6.3 - Multiplayer Armies I Update](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.6.3---20200506)  
