@@ -4,6 +4,6 @@
 ### Fixes:
 * Fixed a bug that broke multiplayer when opening tileinfo
 ### Changes:
-* none
+* Client to Server connection loss is now handled properly
 ### Additions:
-* 
+* none
