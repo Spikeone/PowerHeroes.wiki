@@ -1,5 +1,5 @@
 ## Download
-[PowerHeroes - 0.7.0](https://drive.google.com/file/d/1Ds18sE3LEA1Y9c23SLkiqpudsS-KGAYx/view?usp=sharing)
+[PowerHeroes - 0.7.0](https://drive.google.com/file/d/1SCeNHb8lTWU9olx2GKBG7aCAcozH28TV/view?usp=sharing)
 ## Changelog
 ### Fixes:
 * Fixed a bug that allowed players to build / recruit for other players
