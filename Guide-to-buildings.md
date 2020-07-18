@@ -123,6 +123,58 @@ For buildings, you'll need wood, Sawmills provide wood. Sawmills can be built on
 ![](https://i.imgur.com/6X634EY.png)   
 Those buildings enable you to recruit and improve armies or expand your building areas.   
 ## Barracks
+![](https://i.imgur.com/TqZSmLM.png)   
+To recruit a new army you'll need a Barracks. Using the Army Management screen you can recruit a new army up to 2 tiles around any Barracks you own.              
+**Datasheet:**   
+| Data  | Value |
+| :------------ | :------------ |
+| Gold Cost | 55 |
+| Wood Cost | 20 |
+| Hitpoints | 400 |
+| Buildspeed | 0.2 (5 Turns) |
+| Gold yield | 0 |
+| Wood yield | 0 |
+| Food yield | 0 |
+| People yield | 0 |
 ## Archer range
+![](https://i.imgur.com/MmihN9H.png)   
+To improve your armies and add an archer regiment, your army needs to be next to an Archer range. An archer regiment increases your army strength (minimum roll value) by 1.                
+**Datasheet:**   
+| Data  | Value |
+| :------------ | :------------ |
+| Gold Cost | 65 |
+| Wood Cost | 30 |
+| Hitpoints | 300 |
+| Buildspeed | 0.2 (5 Turns) |
+| Gold yield | 0 |
+| Wood yield | 0 |
+| Food yield | 0 |
+| People yield | 0 |
 ## Stable
+![](https://i.imgur.com/mpuZPDS.png)   
+To improve your armies and add a horsemen regiment, your army needs to be next to an Stable. A horsemen regiment increases your army strength (minimum roll value) by 2.               
+**Datasheet:**   
+| Data  | Value |
+| :------------ | :------------ |
+| Gold Cost | 80 |
+| Wood Cost | 50 |
+| Hitpoints | 300 |
+| Buildspeed | 0.17 (6 Turns) |
+| Gold yield | 0 |
+| Wood yield | 0 |
+| Food yield | 0 |
+| People yield | 0 |
 ## Tower
+![](https://i.imgur.com/8Wee2tY.png)   
+The Tower acts like an Headquarter and allows you to build buildings around it. It's the only building that can be built at a distance of up to 4 tiles to any other Headquarter or Tower. After the building is finished, you'll be able to build in it's vacinity.                  
+**Datasheet:**   
+| Data  | Value |
+| :------------ | :------------ |
+| Gold Cost | 100 |
+| Wood Cost | 100 |
+| Hitpoints | 750 |
+| Buildspeed | 0.17 (6 Turns) |
+| Gold yield | 0 |
+| Wood yield | 0 |
+| Food yield | 0 |
+| People yield | 0 |
