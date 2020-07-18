@@ -1,13 +1,17 @@
 # Content
-[General](https://github.com/Spikeone/PowerHeroes/wiki/Guide-to-buildings#civil-buildings)
+[General](https://github.com/Spikeone/PowerHeroes/wiki/Guide-to-buildings#general)   
+[Civil buildings](https://github.com/Spikeone/PowerHeroes/wiki/Guide-to-buildings#civil-buildings)   
+[Military buildings](https://github.com/Spikeone/PowerHeroes/wiki/Guide-to-buildings#military-buildings)   
+[Top](https://github.com/Spikeone/PowerHeroes/wiki/Guide-to-buildings#content)   
 # General
 In general buildings can be built only around either an Headquarter or a Tower. The maximum distance is 3 tiles (horizontal, vertical and diagonal). The only excepting is the Tower itself which has a maximum distance of 4 tiles.   
 You can't build any building next to (2 Tiles) hostile buildings or armies. You'll have to defeat or destroy them first!       
    
+[Top](https://github.com/Spikeone/PowerHeroes/wiki/Guide-to-buildings#content)   
 # Civil buildings
 ![](https://i.imgur.com/7Il4VzC.png)   
 Those buildings will grant resources you need for recruiting armies.   
-## Headquater
+## Headquarter
 ![](https://i.imgur.com/RYDozix.png)   
 It's not possible to build a headquarter. This building is placed at the start position of each player and represents their base. Throug 'trading' the Headquater generates a small income of all types.   
 **Datasheet:**   
@@ -21,7 +25,8 @@ It's not possible to build a headquarter. This building is placed at the start p
 | Wood yield | 5 |
 | Food yield | 5 |
 | People yield | 5 |
-
+   
+[Top](https://github.com/Spikeone/PowerHeroes/wiki/Guide-to-buildings#content)   
 ## House small
 ![](https://i.imgur.com/pDylBPS.png)   
 The small House is the cheapest in terms of production compared to larger housings. Therefore it comes with the tradeoff, that you need space to build enough small Houses to have the same output as larger versions.    
@@ -36,6 +41,8 @@ The small House is the cheapest in terms of production compared to larger housin
 | Wood yield | 0 |
 | Food yield | 0 |
 | People yield | 2 |
+   
+[Top](https://github.com/Spikeone/PowerHeroes/wiki/Guide-to-buildings#content)   
 ## House medium
 ![](https://i.imgur.com/pDylBPS.png)   
 The medium House is a good choice in between the large House and the small House. It costs slighly more than building two small Houses but therefore takes less space.     
@@ -50,6 +57,8 @@ The medium House is a good choice in between the large House and the small House
 | Wood yield | 0 |
 | Food yield | 0 |
 | People yield | 4 |
+   
+[Top](https://github.com/Spikeone/PowerHeroes/wiki/Guide-to-buildings#content)   
 ## House large
 ![](https://i.imgur.com/Qg3XAqW.png)   
 Although compared to the small House quite expensive, the large House takes much less space. To get the same people yield, you'd need 4 small Houses - thus blocking 400% more space.    
@@ -64,6 +73,8 @@ Although compared to the small House quite expensive, the large House takes much
 | Wood yield | 0 |
 | Food yield | 0 |
 | People yield | 8 |
+   
+[Top](https://github.com/Spikeone/PowerHeroes/wiki/Guide-to-buildings#content)   
 ## Farm
 ![](https://i.imgur.com/CiNxHxs.png)   
 The farm is needed to build fields and producing food.       
@@ -78,6 +89,8 @@ The farm is needed to build fields and producing food.
 | Wood yield | 0 |
 | Food yield | 0 |
 | People yield | 0 |
+   
+[Top](https://github.com/Spikeone/PowerHeroes/wiki/Guide-to-buildings#content)   
 ## Field
 ![](https://i.imgur.com/kETYf9n.png)   
 Fields are your way of producing food. You can build up to 8 fields around a single farm. Fields need to be close to a farm and can't be further away than one node (vertical, horizontal, diagonal).          
@@ -92,6 +105,8 @@ Fields are your way of producing food. You can build up to 8 fields around a sin
 | Wood yield | 0 |
 | Food yield | 1 |
 | People yield | 0 |
+   
+[Top](https://github.com/Spikeone/PowerHeroes/wiki/Guide-to-buildings#content)   
 ## Mine
 ![](https://i.imgur.com/x9oUkgK.png)   
 For buildings and armies, you'll need gold, Mines provide gold. Mines can be built only close to a gold object, this means  on each  of the 4 adjacent tiles.           
@@ -106,6 +121,8 @@ For buildings and armies, you'll need gold, Mines provide gold. Mines can be bui
 | Wood yield | 0 |
 | Food yield | 0 |
 | People yield | 0 |
+   
+[Top](https://github.com/Spikeone/PowerHeroes/wiki/Guide-to-buildings#content)   
 ## Sawmill
 ![](https://i.imgur.com/CGZVErJ.png)   
 For buildings, you'll need wood, Sawmills provide wood. Sawmills can be built only close to a forest object, this means on each of the 4 adjacent tiles.           
@@ -120,7 +137,8 @@ For buildings, you'll need wood, Sawmills provide wood. Sawmills can be built on
 | Wood yield | 6 |
 | Food yield | 0 |
 | People yield | 0 |
-
+   
+[Top](https://github.com/Spikeone/PowerHeroes/wiki/Guide-to-buildings#content)   
 # Military buildings
 ![](https://i.imgur.com/6X634EY.png)   
 Those buildings enable you to recruit and improve armies or expand your building areas.   
@@ -138,6 +156,8 @@ To recruit a new army you'll need a Barracks. Using the Army Management screen y
 | Wood yield | 0 |
 | Food yield | 0 |
 | People yield | 0 |
+   
+[Top](https://github.com/Spikeone/PowerHeroes/wiki/Guide-to-buildings#content)   
 ## Archer range
 ![](https://i.imgur.com/MmihN9H.png)   
 To improve your armies and add an archer regiment, your army needs to be next to an Archer range. An archer regiment increases your army strength (minimum roll value) by 1.                
@@ -152,6 +172,8 @@ To improve your armies and add an archer regiment, your army needs to be next to
 | Wood yield | 0 |
 | Food yield | 0 |
 | People yield | 0 |
+   
+[Top](https://github.com/Spikeone/PowerHeroes/wiki/Guide-to-buildings#content)   
 ## Stable
 ![](https://i.imgur.com/mpuZPDS.png)   
 To improve your armies and add a horsemen regiment, your army needs to be next to an Stable. A horsemen regiment increases your army strength (minimum roll value) by 2.               
@@ -166,6 +188,8 @@ To improve your armies and add a horsemen regiment, your army needs to be next t
 | Wood yield | 0 |
 | Food yield | 0 |
 | People yield | 0 |
+   
+[Top](https://github.com/Spikeone/PowerHeroes/wiki/Guide-to-buildings#content)   
 ## Tower
 ![](https://i.imgur.com/8Wee2tY.png)   
 The Tower acts like an Headquarter and allows you to build buildings around it. It's the only building that can be built at a distance of up to 4 tiles to any other Headquarter or Tower. After the building is finished, you'll be able to build in it's vacinity.                  
@@ -180,3 +204,5 @@ The Tower acts like an Headquarter and allows you to build buildings around it. 
 | Wood yield | 0 |
 | Food yield | 0 |
 | People yield | 0 |
+   
+[Top](https://github.com/Spikeone/PowerHeroes/wiki/Guide-to-buildings#content)   
