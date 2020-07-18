@@ -1,3 +1,5 @@
+# Content
+[General](https://github.com/Spikeone/PowerHeroes/wiki/Guide-to-buildings#civil-buildings)
 # General
 In general buildings can be built only around either an Headquarter or a Tower. The maximum distance is 3 tiles (horizontal, vertical and diagonal). The only excepting is the Tower itself which has a maximum distance of 4 tiles.   
 You can't build any building next to (2 Tiles) hostile buildings or armies. You'll have to defeat or destroy them first!       
