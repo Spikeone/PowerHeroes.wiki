@@ -11,6 +11,7 @@
 * disabled mapreview being created
 * Fixed a bug that allowed players to use debug/testing functions
 * Fixed a bug that caused building destruction sounds being played
+* Fixed some maps
 ### Changes:
 * Removed player face
 * Armies no longer have a random graphic
@@ -52,6 +53,7 @@
 * Changed army tileinfo according to army changes
 * Army tileinfo now shows some basic (debug) information
 * Removed some debug output (decreasing log size)
+* Before each players turn their buildings/armies/resources are initialized
 ### Additions:
 * [WIP] Working on a Fog of War implementation
 * Added keymapping (see \DAT\KEY_MAP.dat)
@@ -61,3 +63,4 @@
 * Added a discord button to the main menu
 * Added an army help button
 * Added building overview
+* Removed some maps
