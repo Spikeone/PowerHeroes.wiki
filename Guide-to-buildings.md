@@ -1,4 +1,4 @@
-# Content
+# Content (Outdated)
 ### [General](https://github.com/Spikeone/PowerHeroes/wiki/Guide-to-buildings#general)   
 ### [Civil buildings](https://github.com/Spikeone/PowerHeroes/wiki/Guide-to-buildings#civil-buildings)   
 [Headquarter](https://github.com/Spikeone/PowerHeroes/wiki/Guide-to-buildings#headquarter)   
