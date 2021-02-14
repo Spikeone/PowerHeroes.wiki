@@ -122,13 +122,21 @@ This event is triggered whenever 2 events have been triggered. That way you can 
 | EventID1 | This is the first event that needs to be triggered | 1 |
 | EventID2 | This is the second event that needs to be triggered | 2 |   
    
-**ON_LOAD**   
+**ON_LOAD_GAME**   
 This event is triggered when loading a game.   
-**Note:** Saving and loading is not implemented.   
+**Note:** Saving and loading is not implemented!   
 | Parameter     | Description   | Example  |
 | :------------- |:------------- | :-----|
 | EventID | This is your ID for referencing this event | 1 |
 | ActionGroup | This is the action group that is excecuted | 1 |
+   
+**ON_LOAD_GAME**   
+This event is triggered when the map is loaded.   
+**Note:** This event should only trigger setting events, any other event may result in unexpected behavior or crashes!   
+| Parameter     | Description   | Example  |
+| :------------- |:------------- | :-----|
+| EventID | This is your ID for referencing this event | 0 |
+| ActionGroup | This is the action group that is excecuted | 0 |
    
 **ON_ROUND**   
 This event is triggered when a specific round starts.   
@@ -226,6 +234,15 @@ This function can be used to set an event state. You can either enable or disabl
 | EventID | This is the ID you set for the event | 12 |
 | State | This is the state the event should have. Use 0 for disabled and 1 for enabled | 0 |   
     
+**SET_FOW**    
+This function is used to toggle the Fog of War state.   
+**Note:** Enabling should be done in `ON_LOAD_MAP` only, disabling is always save    
+
+| Parameter     | Description   | Example  |
+| :------------- |:------------- | :-----|
+| ActionGroup | This is your ID for referencing this group | 1 |
+| FowState | A value of 0 disables Fog of War, any other value enables it | 1 |
+   
 **SET_NAME**    
 This function changes the name of a player.    
 
