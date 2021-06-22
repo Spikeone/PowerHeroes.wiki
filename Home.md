@@ -3,7 +3,6 @@ Join our [Discord](https://discord.gg/ATGmvuN)
 # Downloadable versions   
 ### Current Version:   
 
-https://github.com/Spikeone/PowerHeroes/wiki/Version---0.7.2
 [Version 0.7.2 - Combat Rework](https://github.com/Spikeone/PowerHeroes/wiki/Version---0.7.2)    
 
 <details>
