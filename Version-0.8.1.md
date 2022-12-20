@@ -1,5 +1,5 @@
 ## Download
-[PowerHeroes - 0.8.1](https://drive.google.com/file/d/13RqvNrWA0rAogdLgJySa6zPUrvpUThJ7/view?usp=sharing)
+[PowerHeroes - 0.8.1](https://drive.google.com/file/d/1ldSWMkzug8rXbvFhSyovSPNmECPhh_nr/view?usp=sharing)
 ## Changelog
 ### Fixes:
 * Fixed hidden MP_USEPING option
