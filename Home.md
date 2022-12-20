@@ -3,7 +3,7 @@ Join our [Discord](https://discord.gg/ATGmvuN)
 # Downloadable versions   
 ### Current Version:   
 
-[Version 0.8.0 - Surrender and Balance](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.8.0)    
+[Version 0.8.1 - Campaign and AI preparation](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.8.1)    
 
 
 <details>
