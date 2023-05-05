@@ -1,5 +1,5 @@
 ## Download
-[PowerHeroes - 0.8.2](https://drive.google.com/file/d/1ZJBO2ZMr9gjwuWFH6FrAcCxAitnbH9o7/view?usp=sharing)
+[PowerHeroes - 0.8.2](https://drive.google.com/file/d/1ZJBO2ZMr9gjwuWFH6FrAcCxAitnbH9o7/view?usp=sharing)  
 [Video: First basic AI-Implementation](https://www.youtube.com/watch?v=mEuA0bD0qTY)
 ## Changelog
 ### Fixes:
