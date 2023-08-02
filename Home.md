@@ -3,12 +3,12 @@ Join our [Discord](https://discord.gg/ATGmvuN)
 # Downloadable versions   
 ### Current Version:   
 
-[Version 0.8.2 - AI implementation & performance](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.8.2)    
-
-
+[Version 0.8.3 - AI improvements & campaign preparation](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.8.3)    
+   
 <details>
   <summary>Old Versions 0.8.X</summary>
     
+[Version 0.8.2 - AI implementation & performance](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.8.2)   
 [Version 0.8.1 - Campaign and AI preparation](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.8.1)    
 [Version 0.8.0 - Surrender and Balance](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.8.0)     
 </details>
