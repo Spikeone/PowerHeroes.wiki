@@ -3,10 +3,10 @@ Join our [Discord](https://discord.gg/ATGmvuN)
 # Downloadable versions   
 ### Current Version:   
 
-[Download version from indiedb.com](https://www.indiedb.com/games/powerheroes/downloads)    
+[Download latest version from indiedb.com](https://www.indiedb.com/games/powerheroes/downloads)    
    
 <details>
-  <summary>Old Versions 0.8.0 - 0.8.4</summary>
+  <summary>Old Versions 0.8.0 - 0.8.3</summary>
     
 [Version 0.8.3 - AI improvements & campaign preparation](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.8.3)    
 [Version 0.8.2 - AI implementation & performance](https://github.com/Spikeone/PowerHeroes/wiki/Version-0.8.2)   
