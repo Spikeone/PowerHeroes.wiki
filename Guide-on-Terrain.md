@@ -46,6 +46,32 @@
 | <img width="16" height="16" alt="LAYER_PATH_09" src="https://github.com/user-attachments/assets/1225819a-564c-460d-8edb-fc4ad7bcc4cf" /> | ✔ | ✔ | ✔ | ✔ | ✔ |
 | <img width="16" height="16" alt="LAYER_PATH_10" src="https://github.com/user-attachments/assets/c9166496-bf81-4b5c-8d9f-0fbd16b4ce3a" /> | ✔ | ✔ | ✔ | ✔ | ✔ |
 | <img width="16" height="16" alt="LAYER_PATH_11" src="https://github.com/user-attachments/assets/226f8f15-a2af-4322-94db-a025b0390790" /> | ✔ | ✔ | ✔ | ✔ | ✔ |
+| <img width="16" height="16" alt="LAYER_RIVER_01" src="https://github.com/user-attachments/assets/a9411dce-5620-4f05-928a-8662aefe9ac1" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="LAYER_RIVER_02" src="https://github.com/user-attachments/assets/8e3850b8-3be5-4906-b1c4-bf12a0799cde" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="LAYER_RIVER_03" src="https://github.com/user-attachments/assets/eaceff0e-48e8-4c00-a501-f2bc85bbfa51" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="LAYER_RIVER_04" src="https://github.com/user-attachments/assets/53bfc4aa-101b-4e2b-a8f3-3820772370d9" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="LAYER_RIVER_05" src="https://github.com/user-attachments/assets/a5a69269-4690-42a3-ab4b-8031e8d9de6c" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="LAYER_RIVER_06" src="https://github.com/user-attachments/assets/7bb4a8db-a863-410c-98bb-2a2388355eae" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="LAYER_RIVER_07" src="https://github.com/user-attachments/assets/d8a07981-c52f-45e1-bc57-79609724c9c6" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="LAYER_RIVER_08" src="https://github.com/user-attachments/assets/c2b1eb57-c115-4216-8631-6e2400968b34" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="LAYER_RIVER_09" src="https://github.com/user-attachments/assets/07c5a1c1-e44e-41a3-a69c-295f36c1ff03" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="LAYER_RIVER_10" src="https://github.com/user-attachments/assets/946371f6-b6a2-4f1d-bcf6-e44b25d84bef" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="LAYER_RIVER_11" src="https://github.com/user-attachments/assets/c960c2fd-b1cb-4b8d-aa14-214243007b9e" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="LAYER_RIVER_12" src="https://github.com/user-attachments/assets/b4627ed6-287c-4d28-bcb5-0532f2a000ae" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="LAYER_RIVER_13" src="https://github.com/user-attachments/assets/2f0053e6-c738-458b-af97-e7796f0b3bab" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="LAYER_RIVER_14" src="https://github.com/user-attachments/assets/d50a7164-ad1c-4177-9f99-e170857df147" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="LAYER_RIVER_15" src="https://github.com/user-attachments/assets/cd0d0ab1-784d-497f-87eb-34a0f0389aea" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="LAYER_RIVER_16" src="https://github.com/user-attachments/assets/60ea33a7-3b39-4240-ae48-79dcb2dd93f5" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="LAYER_RIVER_17" src="https://github.com/user-attachments/assets/e4ae1cce-fcdd-4a55-83ff-a562749b7520" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="LAYER_RIVER_18" src="https://github.com/user-attachments/assets/e4516559-1123-4798-94c0-24fea08ec7c3" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="LAYER_RIVER_19" src="https://github.com/user-attachments/assets/4ffbddc3-b2d7-467f-a3b2-59897749289f" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+
+
+
+
+
+
+
 
 
 ### Object (Layer 3)
