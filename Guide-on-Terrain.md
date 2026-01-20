@@ -66,12 +66,40 @@
 | <img width="16" height="16" alt="LAYER_RIVER_18" src="https://github.com/user-attachments/assets/e4516559-1123-4798-94c0-24fea08ec7c3" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
 | <img width="16" height="16" alt="LAYER_RIVER_19" src="https://github.com/user-attachments/assets/4ffbddc3-b2d7-467f-a3b2-59897749289f" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
 
-
-
-
-
-
-
-
-
 ### Object (Layer 3)
+| Texture | 🏠 | ⬅ | ⬆ | ➡ | ⬇ | 
+|----------|----------|----------|----------|----------|----------|
+| <img width="16" height="16" alt="OBJ_BLOCK" src="https://github.com/user-attachments/assets/db26bd06-32f5-4dda-9c53-78b22419f24f" /> | ❌ | ✔ | ✔ | ✔ | ✔ |
+| <img width="16" height="16" alt="OBJ_BONES_01" src="https://github.com/user-attachments/assets/fe70ab31-f7c6-4e56-8b50-c51e73766c47" /> | ❌ | ✔ | ✔ | ✔ | ✔ |
+| <img width="16" height="16" alt="OBJ_BUSH_01" src="https://github.com/user-attachments/assets/df53df80-880f-43a1-acd8-3521e02d8608" /> | ❌ | ✔ | ✔ | ✔ | ✔ |
+| <img width="16" height="16" alt="OBJ_BUSH_02" src="https://github.com/user-attachments/assets/8daff0ff-202e-4084-ad55-bb1c3d0271df" /> | ❌ | ✔ | ✔ | ✔ | ✔ |
+| <img width="16" height="16" alt="OBJ_BUSH_03" src="https://github.com/user-attachments/assets/9df49fc9-f772-44c1-8e2f-0ffb1de305d3" /> | ❌ | ✔ | ✔ | ✔ | ✔ |
+| <img width="16" height="16" alt="OBJ_CASTLE_01" src="https://github.com/user-attachments/assets/476838fe-fca6-4853-ab9e-83b9f5e37574" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="OBJ_CASTLE_02" src="https://github.com/user-attachments/assets/d98f28b5-1703-4d8a-8033-c520cad7f20b" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="OBJ_CASTLE_03" src="https://github.com/user-attachments/assets/e4274b09-e6a1-4ca9-a47d-522136e72fe8" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="OBJ_CASTLE_04" src="https://github.com/user-attachments/assets/cc9f4886-c505-4bb8-9301-f7c1248c56f8" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="OBJ_CASTLE_05" src="https://github.com/user-attachments/assets/1e53339a-457f-430b-ad5b-46b577d72dda" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="OBJ_CASTLE_06" src="https://github.com/user-attachments/assets/8b98483d-0dd3-46f3-a955-18866265d887" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="OBJ_CASTLE_07" src="https://github.com/user-attachments/assets/dacfbc53-604b-48ba-a3bf-191d88bd4f15" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="OBJ_CASTLE_08" src="https://github.com/user-attachments/assets/b7dc9cdb-d9a5-458d-a7b5-c065eca1076e" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="OBJ_CASTLE_09" src="https://github.com/user-attachments/assets/2db314b0-2cbb-4264-945b-b59d2bd96238" /> | ❌ | ✔ | ✔ | ✔ | ✔ |
+| <img width="16" height="16" alt="OBJ_CASTLE_10" src="https://github.com/user-attachments/assets/dbcf77ba-d2fb-4daa-8de6-f22b8f45b511" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="OBJ_CASTLE_11" src="https://github.com/user-attachments/assets/a2764c2a-2d67-4472-bfc1-acfce2f109f2" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="OBJ_CASTLE_12" src="https://github.com/user-attachments/assets/72b03874-06e8-4529-9481-dd4909e876d6" /> | ❌ | ✔ | ✔ | ✔ | ✔ |
+| <img width="16" height="16" alt="OBJ_CASTLE_13" src="https://github.com/user-attachments/assets/7493a614-cedf-459f-8556-1487f61a0591" /> | ❌ | ✔ | ✔ | ✔ | ✔ |
+| <img width="16" height="16" alt="OBJ_CASTLE_14" src="https://github.com/user-attachments/assets/62cb41b2-9d42-463f-8dca-c48e3c79102d" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="OBJ_CASTLE_15" src="https://github.com/user-attachments/assets/b824dd82-7122-455a-9726-343b25fe44e3" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="OBJ_CASTLE_16" src="https://github.com/user-attachments/assets/9b56692a-f0e2-4b1f-bae0-0e634b4dc7b3" /> | ❌ | ✔ | ✔ | ✔ | ✔ |
+| <img width="16" height="16" alt="OBJ_CASTLE_17" src="https://github.com/user-attachments/assets/39a35eb4-8ff6-4597-a9cf-6190865fc48b" /> | ❌ | ✔ | ✔ | ✔ | ✔ |
+| <img width="16" height="16" alt="OBJ_CHEST_01" src="https://github.com/user-attachments/assets/51e57311-63b6-4c5a-9d07-d7b95404d546" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="OBJ_CHEST_02" src="https://github.com/user-attachments/assets/8213f126-6223-4f79-a0b0-8eacbe41b3ba" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="OBJ_GOLD_01" src="https://github.com/user-attachments/assets/a7fe9271-7750-4307-8ef0-de29ef7ebaac" /> | ❌ | ✔ | ✔ | ✔ | ✔ |
+| <img width="16" height="16" alt="OBJ_HARBOR_01" src="https://github.com/user-attachments/assets/0be3409e-310d-440d-a37b-f3ca7c655e2a" /> | ❌ | ✔ | ✔ | ✔ | ✔ |
+| <img width="16" height="16" alt="OBJ_MOUNTAIN_01" src="https://github.com/user-attachments/assets/3f86f9ba-631f-48d4-bc85-d534b1f9b50a" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="OBJ_MOUNTAIN_02" src="https://github.com/user-attachments/assets/af744fb7-e060-41a9-acaf-f33dc32a2b87" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="OBJ_MOUNTAIN_03" src="https://github.com/user-attachments/assets/d7148f85-1abb-477c-87c8-550e3157e917" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="OBJ_MOUNTAIN_04" src="https://github.com/user-attachments/assets/1bbf44c6-1bca-41dc-a421-723c377a27a3" /> | ❌ | ✔ | ✔ | ✔ | ✔ |
+| <img width="16" height="16" alt="OBJ_RUINS_01" src="https://github.com/user-attachments/assets/109a064c-2914-411c-ab5e-938e1d764273" /> | ❌ | ✔ | ✔ | ✔ | ✔ |
+| <img width="16" height="16" alt="OBJ_RUINS_02" src="https://github.com/user-attachments/assets/f60feca2-5589-4c9b-8f99-141f4ebfe3ab" /> | ❌ | ✔ | ✔ | ✔ | ✔ |
+| <img width="16" height="16" alt="OBJ_SHIP_01" src="https://github.com/user-attachments/assets/f7f39e8c-e81b-4f8c-96b8-45f7ce12fb67" /> | ❌ | ❌ | ❌ | ❌ | ❌ |
+| <img width="16" height="16" alt="OBJ_SIGNPOST_01" src="https://github.com/user-attachments/assets/7b80a1a7-8e91-4e8f-8422-bab1601862d2" /> | ❌ | ✔ | ✔ | ✔ | ✔ |
